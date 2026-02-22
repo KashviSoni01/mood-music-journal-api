@@ -15,9 +15,6 @@ https://mood-music-journal-api.onrender.com
 - [Authentication](#authentication)
 - [Database Schema](#database-schema)
 - [Environment Variables](#environment-variables)
-- [Local Development](#local-development)
-- [Deployment (Render)](#deployment-render)
-- [Security](#security)
 
 ---
 
