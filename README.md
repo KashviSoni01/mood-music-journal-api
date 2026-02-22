@@ -3,6 +3,10 @@
 REST API backend for a mood journal application. Users authenticate, log their current mood, and receive AI-generated song suggestions (via Google Gemini). Mood entries and associated songs are persisted in PostgreSQL.
 
 ---
+## 🌍 Live API
+
+Production Base URL:
+https://mood-music-journal-api.onrender.com
 
 ## Table of Contents
 
